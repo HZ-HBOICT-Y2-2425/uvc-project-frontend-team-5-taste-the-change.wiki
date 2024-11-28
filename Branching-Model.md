@@ -17,5 +17,11 @@ GitFlow facilitates multi-feature development by:
 
 GitFlow's structured approach to branching helps manage complex projects, ensures code stability and allows for organized, efficient development of multiple features.
 
+### Multiple releases
+GitFlow facilitates multiple releases by:
+- **Parallel releases**: GitFlow supports the management of multiple release versions simultaneously. For example, while working on a major upcoming release, you can still maintain and patch the current release version without interfering with ongoing development using Hotfix branches.
+- **Release stability**: The use of the main branch for releases ensures that only thoroughly tested and stable code is released. This reduces the risk of releasing unfinished or unstable features. 
+
+By maintaining a well-defined branching strategy, GitFlow ensures that your codebase remains stable, organized and manageable, even as you handle multiple releases. 
 
 ## Why we chose this model
