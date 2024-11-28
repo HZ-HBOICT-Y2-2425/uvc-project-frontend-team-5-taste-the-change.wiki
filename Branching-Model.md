@@ -24,4 +24,12 @@ GitFlow facilitates multiple releases by:
 
 By maintaining a well-defined branching strategy, GitFlow ensures that your codebase remains stable, organized and manageable, even as you handle multiple releases. 
 
+## How it supports hotfixes to released software
+GitFlow facilitates hotfices on released software by:
+- **Hotfix branch creation**: When a critical bug is found in released code, a hotfix branch is created directly from the main branch. This allows us to isolate the bugfix from other ongoing development. This also ensures that urgent fixes can be addressed without waiting for the next release.
+- **Direct deployment**: Once the hotfix is tested and confirmed, it can be merged back into the main branch and deployed immediately. This ensures that the fix reaches users as quickly as possible.
+- **Synchronization**: After the hotfix is merged into main, it is also merged back into the develop branch to keep the development branch up-to-date, preventing the bug from reoccurring in future releases. 
+
+By supporting hotfixes in this way, the GitFlow model allows for a structured yet flexible approach to managing urgent bugfixes, ensuring that critical issues can be resolved in a proper way and quickly reach the end user. 
+
 ## Why we chose this model
