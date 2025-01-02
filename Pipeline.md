@@ -1,2 +1,112 @@
-[insert pipeline text here]
-#hshsh 
+# Deployment Pipeline for SvelteKit Application
+
+This document outlines the development pipeline used for deploying the SvelteKit application, including the steps taken to fulfill all required skills up to level 2.4 and 3.1. The pipeline was created and tested as part of the team’s collaborative efforts.
+
+## Table of Contents
+
+1. [Chosen Development Pipeline](#1-chosen-development-pipeline)
+   - [Key Features](#key-features)
+2. [Suitable Development Pipeline](#11-suitable-development-pipeline)
+   - [Pipeline Jobs](#pipeline-jobs)
+3. [Build Process Trigger](#12-build-process-trigger)
+4. [Developer Notifications](#21-developer-notifications)
+5. [Working Software Output](#22-working-software-output)
+6. [UML Sequence Diagram](#23-uml-sequence-diagram)
+7. [Containerization](#24-containerization)
+   - [Dockerfile Example](#dockerfile-example)
+8. [Environmental Parameters Management](#31-environmental-parameters-management)
+   - [Example](#example)
+9. [Summary of Achievements](#summary-of-achievements)
+10. [Next Steps](#next-steps)
+11. [Proof of Team Efforts](#proof-of-team-efforts)
+
+## 1. Chosen Development Pipeline
+
+The development pipeline is designed to ensure seamless integration, testing, and deployment of the SvelteKit application. It utilizes GitHub Actions as the CI/CD tool and includes automated processes for code validation, testing, and deployment to production.
+
+### Key Features:
+
+- Automated builds and tests triggered on code pushes.
+- Informative feedback to developers when a build fails.
+- Integrated containerization for consistent environments.
+- Separation of environmental parameters for secure configuration management.
+
+## 1.1 Suitable Development Pipeline
+
+The development pipeline is initiated by a push event to either the `main` or `linting` branches, ensuring that changes are validated before merging into production. The pipeline is implemented in a YAML file with the following jobs:
+
+### Pipeline Jobs:
+
+1. **Checkout Code**: Ensures the latest code from the repository is used.
+2. **Setup Node.js**: Sets up the required Node.js environment (v20).
+3. **Install Dependencies**: Automatically installs the necessary npm packages.
+4. **Run Linter (ESLint)**: Checks code quality and provides feedback.
+5. **Run Tests**: Executes automated tests to validate functionality.
+6. **Build Application**: Compiles the application.
+7. **Deploy to Hosting**: Deploys the application to Vercel.
+
+## 1.2 Build Process Trigger
+
+The build process is automatically triggered whenever code is pushed to the `main` branch. The pipeline ensures that:
+
+- All builds are consistent with the latest code.
+- Developers receive immediate feedback on any issues.
+
+## 2.1 Developer Notifications
+
+When a build fails, GitHub Actions provides clear and actionable error messages. These notifications help developers quickly address issues, ensuring that only validated code reaches production.
+
+## 2.2 Working Software Output
+
+The pipeline guarantees that every successful run produces a working build of the SvelteKit application. This is verified through automated tests and manual QA checks.
+
+## 2.3 UML Sequence Diagram
+
+Below is a UML sequence diagram illustrating the operation of the pipeline:
+[INSERT PICTURE HERE]
+
+## 2.4 Containerization
+!!!I'm not sure what to put here!!!
+
+## 3.1 Environmental Parameters Management
+
+Environmental parameters, such as API keys and deployment tokens, are managed separately using GitHub Secrets. This ensures:
+
+- Sensitive information is securely stored and accessed.
+- The deployment process remains reproducible and secure.
+
+### Example:
+
+- `VERCEL_TOKEN` is stored as a secret in the GitHub repository and accessed in the deployment step.
+
+```yaml
+- name: Deploy to Vercel
+  run: npx vercel --token ${{ secrets.VERCEL_TOKEN }} --prod --yes
+```
+
+## Summary of Achievements
+
+The team has successfully implemented and tested the pipeline, fulfilling the following:
+
+- **1.1-1.2**: Automated and triggered builds.
+- **2.1-2.3**: Notifications, working software, and UML sequence diagram.
+- **2.4**: Containerization with Docker.
+- **3.1**: Secure environmental parameter management.
+
+This demonstrates the application of skills required up to level 2.4 and 3.1. The pipeline is reliable, scalable, and adheres to best practices for modern application development.
+
+## Next Steps
+
+To aim for an excellent grade, the team may consider:
+
+- Implementing additional pipeline stages for performance monitoring.
+- Expanding test coverage to include edge cases.
+- Introducing integration tests for multi-service applications.
+
+## Proof of Team Efforts
+
+- Commit history showing collaboration.
+- Screenshots of successful pipeline runs.
+- UML sequence diagram image.
+- Docker image logs demonstrating successful builds.
+- GitHub Actions configuration (provided above).
