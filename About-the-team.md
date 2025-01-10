@@ -1,5 +1,5 @@
 # Welcome to our team page
-We are team 5, also known as team Taste the change. We are a team of 5 second-year HBO-ICT students at the HZ University of Applied Sciences. On the homepage you can read all about our project, and here you can see some information regarding the team, such as agreements that we've made.  
+We are team 5, also known as team Taste the change. We are a team of 5 second-year HBO-ICT students at the HZ University of Applied Sciences. Here you can see some information regarding the team, such as agreements that we've made. On the homepage you can read all about our project. 
 
 ## Team agreements
 ### Working hours & place
