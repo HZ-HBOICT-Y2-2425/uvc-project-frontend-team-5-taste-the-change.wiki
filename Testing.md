@@ -1,5 +1,3 @@
-# Testing Strategy
-
 This page outlines the testing strategy for the SvelteKit application, focusing on unit test execution, static code analysis, and increasing code coverage over sprints.
 
 ## Table of Contents
