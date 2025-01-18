@@ -47,6 +47,7 @@ Refer to the [github project](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects
 
 ## 2.8 The new software is tested with the end user (acceptance test)
 Each sprint, we had 3 user tests which you can find more about in the sprint reports like the screenshot below. We organised all feedback from users into starts stops and keeps and then collectively discussed the priority and feasibility of each.
+
 ![image](https://github.com/user-attachments/assets/f948e448-0df0-4245-bd1c-154460413d49)
 
 ## 3.1 A (release schedule) planning is made for the long run, co-ordinated with the end user and developers
