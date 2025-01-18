@@ -41,11 +41,12 @@ We haven't needed to do this due to making sure that all our releases are stable
 We have hotfixed the recipe page's alignment with the following pull request:
 ![image](https://github.com/user-attachments/assets/34c570d9-b3dc-425c-9fdb-7c24fafdec48)
 
-
 ## 2.7 Project documentation is updated for every release (to support onboarding of a new developer/tester)
 Refer to the [github project](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects/37/views/4) sprints, where at the end of each we take note of the release creation and everything that was done and what still needs to be done.
 ![image](https://github.com/user-attachments/assets/ef1970ad-e464-44f2-a5f8-85c9b31ae27c)
 
 ## 2.8 The new software is tested with the end user (acceptance test)
+Each sprint, we had 3 user tests which you can find more about in the sprint reports like the screenshot below. We organised all feedback from users into starts stops and keeps and then collectively discussed the priority and feasibility of each.
+![image](https://github.com/user-attachments/assets/f948e448-0df0-4245-bd1c-154460413d49)
 
 ## 3.1 A (release schedule) planning is made for the long run, co-ordinated with the end user and developers
