@@ -183,6 +183,18 @@ Here you can read all the user stories regarding our project. We have decided to
 
 15.2. As a user, I want to be able to use the application on my phone. 
 
+## 16. Development
+16.1 As a developer, I want to implement unit testing to the recipes.
+
+16.2 As a developer, I want every release to have a hotfix associated to it.
+
+## 17 Progress
+17.1 As a user, I want to be able to view my progress for my weekly goal.
+
+17.2 As a user, I want to be able to update my progress by completing recipes.
+
+17.3 As a user, I want to be able to get encouraging messages from the mascot to motivate me even more.
+
 # How we came to this amount of user stories
 a=5, n=3, m > 4 
 
