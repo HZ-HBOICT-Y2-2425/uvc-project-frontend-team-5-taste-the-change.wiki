@@ -31,12 +31,20 @@ In the figure above you can see a column of our planning (each sprint has this c
 _Please refer to the user stories ([User stories page](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/wiki/Our-User-Stories)) to see the calculation for our team, which is at the bottom of the page._
 
 ## 2.4 The new software is tested locally (system test)
+With the use of [pull requests and reviews](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/pulls?page=1&q=is%3Apr+is%3Aclosed) on locked branches (main and development), each developer (or assigned reviewer) has to test a feature on their end before merging it.
+![image](https://github.com/user-attachments/assets/9105610f-ef7c-4fe8-92b2-3bbad297e76e)
 
 ## 2.5 A release has been rolled back to an earlier stable version
+We haven't needed to do this due to making sure that all our releases are stable before making them.
 
 ## 2.6 A hotfix release has been realised
+We have hotfixed the recipe page's alignment with the following pull request:
+![image](https://github.com/user-attachments/assets/34c570d9-b3dc-425c-9fdb-7c24fafdec48)
+
 
 ## 2.7 Project documentation is updated for every release (to support onboarding of a new developer/tester)
+Refer to the [github project](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects/37/views/4) sprints, where at the end of each we take note of the release creation and everything that still needs to be done.
+![image](https://github.com/user-attachments/assets/ef1970ad-e464-44f2-a5f8-85c9b31ae27c)
 
 ## 2.8 The new software is tested with the end user (acceptance test)
 
