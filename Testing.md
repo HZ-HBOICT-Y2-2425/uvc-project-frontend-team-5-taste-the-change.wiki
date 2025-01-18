@@ -36,7 +36,7 @@ describe('Landing Page', () => {
 Run the tests locally with:
 
 ```bash
-npm test
+npm run test
 ```
 
 ### Pipeline Testing
