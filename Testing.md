@@ -92,33 +92,25 @@ Branches covered
 Functions covered
 Reports are reviewed and used to guide development efforts to improve test coverage.
 
-Increasing Code Coverage
-
+##Increasing Code Coverage
 Generating Code Coverage Reports
-
 The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarCloud.
-
 Run Jest with coverage enabled:
 
 jest --coverage
 
 This generates metrics for:
-
 Statements covered
-
 Branches covered
-
 Functions covered
 
 Coverage reports are also automatically generated in the CI pipeline.
-
 Example CI Workflow Step:
 
 - name: Run Vitest Tests and Generate Coverage
   run: npx vitest --coverage
 
 Commenting Coverage Reports
-
 Using the jest-coverage-comment action, the pipeline posts coverage results directly on pull requests:
 
 - name: Post Jest Coverage Comment
@@ -138,16 +130,10 @@ Using the jest-coverage-comment action, the pipeline posts coverage results dire
     coverage-path: ./coverage/lcov-report/index.html
 
 Summary
-
 The testing strategy ensures that:
-
 Unit tests are executed both locally and within the CI/CD pipeline.
-
 Static code analysis tools enforce coding standards and identify improvement areas.
-
 Code coverage increases with every sprint, guided by metrics generated from Jest and SonarCloud.
-
-
 By implementing these practices, the team ensures the quality, maintainability, and reliability of the application.
 
 ![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
