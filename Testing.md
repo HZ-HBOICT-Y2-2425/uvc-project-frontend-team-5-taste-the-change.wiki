@@ -19,17 +19,17 @@ This page outlines the testing strategy for the SvelteKit application, focusing 
 Unit tests are executed locally inside the IDE using Jest. Below is an example:
 
 ```javascript
-// sum.js
-function sum(a, b) {
-  return a + b;
-}
-export default sum;
+import { render } from '@testing-library/svelte';
+import LandingPage from '../routes/landing/+page.svelte';
 
-// sum.test.js
-import sum from './sum';
+describe('Landing Page', () => {
+  it('renders the landing page correctly', () => {
+    // Render the landing page component
+    const { getByText } = render(LandingPage);
 
-test('adds 1 + 2 to equal 3', () => {
-  expect(sum(1, 2)).toBe(3);
+    // Test if certain content exists (adjust to what should be on your homepage)
+    expect(getByText('Embrace a greener plate. One Bite at a Time.')).toBeInTheDocument();
+  });
 });
 ```
 
