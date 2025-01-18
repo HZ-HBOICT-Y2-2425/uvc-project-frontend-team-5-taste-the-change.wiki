@@ -64,6 +64,7 @@ When a build fails, GitHub Actions provides clear and actionable error messages.
 ## 2.2 Working Software Output
 
 The pipeline guarantees that every successful run produces a working build of the SvelteKit application. This is verified through automated tests and manual QA checks.
+_Refer to 1.2's first screenshot as an example of a successfully built push_
 
 ## 2.3 UML Sequence Diagram
 
