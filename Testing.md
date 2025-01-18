@@ -97,4 +97,5 @@ Static code analysis tools enforce coding standards and identify improvement are
 Code coverage increases with every sprint.
 By implementing these practices, the team ensures the quality, maintainability, and reliability of the application.
 
-![image](https://github.com/user-attachments/assets/8c60cb78-91d8-4f32-912a-56f0284e7515)
+![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
+
