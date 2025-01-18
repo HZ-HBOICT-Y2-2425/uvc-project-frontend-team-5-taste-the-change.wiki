@@ -13,7 +13,7 @@ This document outlines the development pipeline used for deploying the SvelteKit
 5. [Working Software Output](#22-working-software-output)
 6. [UML Sequence Diagram](#23-uml-sequence-diagram)
 7. [Containerization](#24-containerization)
-   - [Dockerfile Example](#dockerfile-example)
+   - [Implementation](#Implementation)
 8. [Environmental Parameters Management](#31-environmental-parameters-management)
    - [Example](#example)
 9. [Summary of Achievements](#summary-of-achievements)
@@ -64,8 +64,24 @@ The pipeline guarantees that every successful run produces a working build of th
 
 Below is a UML sequence diagram illustrating the operation of the pipeline:
 ![image](https://github.com/user-attachments/assets/5e6dc64d-7266-401d-8b6b-97ebfec6434a)
-## 2.4 Containerization
-!!!I'm not sure what to put here!!!
+
+## **2.4 Containerization Applied**
+
+Containerization ensures that the backend services are packaged, tested, and deployed along with all their required dependencies, providing a consistent and reproducible runtime environment. This process is implemented in our backend deployment pipeline using **Docker Compose**.
+
+### **Implementation**
+- **Packaging**: Each backend service is defined as a Docker container in the `docker-compose.yml` file. The pipeline builds Docker images for services like `Articles API`, `Recipes API`, and `Goals API`, ensuring they include dependencies such as Node.js and npm packages.
+  
+- **Testing**: Although not yet fully implemented, the pipeline structure supports adding automated tests (e.g., unit or integration tests) before building Docker images. This ensures the functionality of services before deployment.
+
+- **Deployment**: The pipeline uses the `docker-compose up -d` command to deploy the containers to the target environment. The images are also pushed to Docker Hub, enabling reuse across environments.
+
+#### **Evidence**
+1. **Docker Compose Usage**:
+   ```yaml
+   docker-compose -f docker-compose.yml build
+   docker-compose -f docker-compose.yml push
+   docker-compose -f docker-compose.yml up -d
 
 ## 3.1 Environmental Parameters Management
 
