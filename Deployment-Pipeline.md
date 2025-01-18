@@ -47,14 +47,19 @@ The development pipeline is initiated by a push event to either the `main` or `l
 
 ## 1.2 Build Process Trigger
 
-The build process is automatically triggered whenever code is pushed to the `main` branch. The pipeline ensures that:
+The build process is automatically triggered whenever code is merged into main or a pull request is created. The pipeline ensures that:
 
 - All builds are consistent with the latest code.
 - Developers receive immediate feedback on any issues.
 
+![image](https://github.com/user-attachments/assets/c2ff7d62-280b-4c44-aeb9-890dd0bc5148)
+![image](https://github.com/user-attachments/assets/e128e74f-9ad5-4480-8ae5-cf2a6f58a00a)
+
+
 ## 2.1 Developer Notifications
 
 When a build fails, GitHub Actions provides clear and actionable error messages. These notifications help developers quickly address issues, ensuring that only validated code reaches production.
+
 
 ## 2.2 Working Software Output
 
