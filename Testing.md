@@ -92,7 +92,7 @@ Branches covered
 Functions covered
 Reports are reviewed and used to guide development efforts to improve test coverage.
 
-##Increasing Code Coverage
+## Increasing Code Coverage
 Generating Code Coverage Reports
 The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarCloud.
 Run Jest with coverage enabled:
