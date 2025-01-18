@@ -43,10 +43,13 @@ npm run test
 Unit tests are automatically executed inside the development pipeline. The following pipeline step ensures all tests pass:
 
 yaml
-Code kopiëren
+```bash
 - name: Run Tests
   run: npm run test
   continue-on-error: false
+```
+![image](https://github.com/user-attachments/assets/1e023e03-1a75-4432-aef0-211c70477868)
+
 Static Code Analysis
 Linter (ESLint)
 The pipeline includes a linter step using ESLint, configured to follow the team's coding standards. The linter checks code quality and enforces consistency.
