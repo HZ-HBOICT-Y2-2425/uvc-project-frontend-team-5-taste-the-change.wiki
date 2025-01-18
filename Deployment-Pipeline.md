@@ -63,8 +63,7 @@ The pipeline guarantees that every successful run produces a working build of th
 ## 2.3 UML Sequence Diagram
 
 Below is a UML sequence diagram illustrating the operation of the pipeline:
-[INSERT PICTURE HERE]
-
+![image](https://github.com/user-attachments/assets/5e6dc64d-7266-401d-8b6b-97ebfec6434a)
 ## 2.4 Containerization
 !!!I'm not sure what to put here!!!
 
