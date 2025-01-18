@@ -66,6 +66,9 @@ When a build fails, GitHub Actions provides clear and actionable error messages.
 The pipeline guarantees that every successful run produces a working build of the SvelteKit application. This is verified through automated tests and manual QA checks.
 _Refer to 1.2's first screenshot as an example of a successfully built push_
 
+![image](https://github.com/user-attachments/assets/640130ba-6478-4303-aec0-730624efe8d9)
+This is a picture of a merge into main to show that all tests have passed succesfully, and the code is deployed in vercel automaticly. 
+
 ## 2.3 UML Sequence Diagram
 
 Below is a UML sequence diagram illustrating the operation of the pipeline:
@@ -74,9 +77,6 @@ Below is a UML sequence diagram illustrating the operation of the pipeline:
 ## **2.4 Containerization Applied**
 
 Containerization ensures that the backend services are packaged, tested, and deployed along with all their required dependencies, providing a consistent and reproducible runtime environment. This process is implemented in our backend deployment pipeline using **Docker Compose**.
-
-![image](https://github.com/user-attachments/assets/640130ba-6478-4303-aec0-730624efe8d9)
-this is a picture of a merge into main to show that all tests have passed succesfully, and the code is deployed in vercel automaticly. 
 
 ### **Implementation**
 - **Packaging**: Each backend service is defined as a Docker container in the `docker-compose.yml` file. The pipeline builds Docker images for services like `Articles API`, `Recipes API`, and `Goals API`, ensuring they include dependencies such as Node.js and npm packages.
