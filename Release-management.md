@@ -15,6 +15,7 @@ _To see an example of user stories being mentioned in a release, please refer to
 It is a bit hard to read, but this shows an example of our sprint planning, which is two weeks. You can also view the sprint planning for sprint 2 (which is in the example) here: [Taste the Change - Sprint 2](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects/37/views/2)
 
 ## 1.4 The new software is smoke tested
+Refer to the [github Actions](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/actions), [deployment pipeline](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/wiki/Deployment-Pipeline) and [testing](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/wiki/Testing) sections.
 
 ## 2.1 A feature release has been realised
 _Please refer to 1.1_
