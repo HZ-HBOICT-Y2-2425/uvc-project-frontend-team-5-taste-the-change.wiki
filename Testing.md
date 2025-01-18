@@ -15,6 +15,7 @@ This page outlines the testing strategy for the SvelteKit application, focusing 
 ## Unit Tests Execution
 
 ### Local Testing
+***
 
 Unit tests are executed locally inside the IDE using Jest. Below is an example:
 
@@ -40,6 +41,8 @@ npm run test
 ```
 
 ### Pipeline Testing
+***
+
 Unit tests are automatically executed inside the development pipeline. The following pipeline step ensures all tests pass:
 
 **yaml file - step 4** (see picture below)
@@ -92,7 +95,9 @@ Branches covered
 Functions covered
 Reports are reviewed and used to guide development efforts to improve test coverage.
 
-## Increasing Code Coverage
+### Increasing Code Coverage
+***
+
 Generating Code Coverage Reports
 The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarCloud.
 Run Jest with coverage enabled:
