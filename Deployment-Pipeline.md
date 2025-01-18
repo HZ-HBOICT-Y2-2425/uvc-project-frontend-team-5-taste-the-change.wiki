@@ -59,7 +59,7 @@ The build process is automatically triggered whenever code is merged into main o
 ## 2.1 Developer Notifications
 
 When a build fails, GitHub Actions provides clear and actionable error messages. These notifications help developers quickly address issues, ensuring that only validated code reaches production.
-
+![image](https://github.com/user-attachments/assets/5d003edc-196b-48a6-a604-68b2acfdbe99)
 
 ## 2.2 Working Software Output
 
