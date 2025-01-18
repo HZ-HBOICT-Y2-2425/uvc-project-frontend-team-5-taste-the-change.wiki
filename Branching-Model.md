@@ -1,15 +1,17 @@
-# GitFlow Branching Model
-For our branching model, we have chosen to use the GitFlow branching model. In Figure 1 below you can view how that model typically looks. 
+## 1.1 Pull-requests are used to add new software to the main repository
+![Schermafbeelding 2025-01-18 150429](https://github.com/user-attachments/assets/69d1cb7c-dd51-404e-95a0-b4d7d0de1a21)
+![Schermafbeelding 2025-01-18 150602](https://github.com/user-attachments/assets/ac1df808-4163-4f8f-836f-fd073f3d3f82)
+
+## 2.1 A branching model exists that supports collaboration between team members
+We have chosen to use the GitFlow model with a small modification. Instead of having a dedicated release branch, each merge from development into main will act as a new release. In the first figure you can see the classic GitFlow model and in the second figure you can see your adaptation of it. 
 
 ![gitflow-branching-strategy](https://github.com/user-attachments/assets/dc8c5c1b-4eb1-4d0e-98dd-3ddc1603feb5)
-
-## How we apply it
-Below in figure 2 you can view a visualized version of our branching model. While we are using the GitFlow model, we made a small adjustment to make it better fit our working style as a team. We have decided to remove the release branch part of the default model. 
 ![UVC Project Diagrammen - Pagina 3](https://github.com/user-attachments/assets/664ff99e-674f-4aae-81b8-a39940052ad4)
 
-## How it supports Multiple Feature development & multiple releases
-We have chosen a branching model that supports multi-feature development & multiple releases, as those things are of key-importance for our project. For the course of the project we have atleast 3 releases planned (one per sprint) and therefor this has to be supported by our branching model. Besides that, we plan to have multiple features ready for each release, which will be developed simultaniously. 
-### Multiple features
+## 2.2 The branching model supports multiple feature development
+![Schermafbeelding 2025-01-18 152932](https://github.com/user-attachments/assets/a1a65dbf-14b7-46ae-9440-7b6dc48aa01e)
+![Schermafbeelding 2025-01-18 153325](https://github.com/user-attachments/assets/68087282-ca8c-4565-a073-e8ec046e5e1e)
+
 GitFlow facilitates multi-feature development by:
 - **Isolation of features**: By having seperate feature branches, each feature is developed in a place isolated from other features. This reduces the changes of conflicts, which in turn will better streamline and fasten our development process. 
 - **Parallel Development**: Due to having separate feature branches, as a team we can work on multiple features at the exact same time, without being dependant on eachother. 
@@ -17,14 +19,21 @@ GitFlow facilitates multi-feature development by:
 
 GitFlow's structured approach to branching helps manage complex projects, ensures code stability and allows for organized, efficient development of multiple features.
 
-### Multiple releases
+_For further proof, please refer to 2.1, Figure 2._
+
+## 2.3 The branching model supports multiple releases
+[Link to our releases](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/releases)
+![Schermafbeelding 2025-01-18 153519](https://github.com/user-attachments/assets/ae50c7cc-32b5-47b4-8ae4-7b9ec1debab6)
+
 GitFlow facilitates multiple releases by:
 - **Parallel releases**: GitFlow supports the management of multiple release versions simultaneously. For example, while working on a major upcoming release, you can still maintain and patch the current release version without interfering with ongoing development using Hotfix branches.
 - **Release stability**: The use of the main branch for releases ensures that only thoroughly tested and stable code is released. This reduces the risk of releasing unfinished or unstable features. 
 
 By maintaining a well-defined branching strategy, GitFlow ensures that your codebase remains stable, organized and manageable, even as you handle multiple releases. 
 
-## How it supports hotfixes to released software
+## 2.4 The branching model supports a hotfix scenario (on released software)
+![Schermafbeelding 2025-01-18 153627](https://github.com/user-attachments/assets/3c39c9dd-0e99-437d-870e-7efe5b923bd9)
+
 GitFlow facilitates hotfices on released software by:
 - **Hotfix branch creation**: When a critical bug is found in released code, a hotfix branch is created directly from the main branch. This allows us to isolate the bugfix from other ongoing development. This also ensures that urgent fixes can be addressed without waiting for the next release.
 - **Direct deployment**: Once the hotfix is tested and confirmed, it can be merged back into the main branch and deployed immediately. This ensures that the fix reaches users as quickly as possible.
@@ -32,7 +41,7 @@ GitFlow facilitates hotfices on released software by:
 
 By supporting hotfixes in this way, the GitFlow model allows for a structured yet flexible approach to managing urgent bugfixes, ensuring that critical issues can be resolved in a proper way and quickly reach the end user. 
 
-## Why we chose this model
+## 3.1 Other branching models/workflows are useful as well but did not fit the teams way of working (elaborate the differences)
 We made the decision to stick with a slightly adjusted version of GitFlow, as we felt that this branching model fit our way of working best, while also supporting our needs regarding managing multiple releases, developing multiple features simultaneously & creating hotfixes on released software. 
 
 ### Pros of GitFlow
@@ -44,7 +53,10 @@ We made the decision to stick with a slightly adjusted version of GitFlow, as we
 - In the event that testing of changes fails, it will become difficult to find out where the issue exactly is, due to the big amount of commits. 
 - Can be compicated and advanced for many of today's projects. 
  
-Some of the other options that we looked at are:
+### Some of the other options that we looked at are:
+
+***
+
 ### GitHub Flow
 This is a simplified version of GitFlow, where both the release and development branches have been removed. You make feature branches off of main and when you finish developing and testing you merge that back into main. The feature branch is then deleted. Some pros and cons about this model:
 - **pro**: Suited for small teams and web applications. 
@@ -63,4 +75,4 @@ Trunk-based development is a branching strategy that requires no branches. Inste
 - **pro**: Fits continous integration
 - **pro**: Allows you to have better visibility over what changes are being made
 - **con**: Very vunerable to bugs sneaking in
-- **con**: Is more suited for senior developers, who already have quite a lot of experience with different models for development and like to experiment. 
+- **con**: Is more suited for senior developers, who already have quite a lot of experience with different models for development and like to experiment.
