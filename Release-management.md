@@ -15,7 +15,7 @@ _To see an example of user stories being mentioned in a release, please refer to
 It is a bit hard to read, but this shows an example of our sprint planning, which is two weeks. You can also view the sprint planning for sprint 2 (which is in the example) here: [Taste the Change - Sprint 2](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects/37/views/2)
 
 ## 1.4 The new software is smoke tested
-Refer to the [github Actions](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/actions), [deployment pipeline](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/wiki/Deployment-Pipeline) and [testing](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/wiki/Testing) sections.
+_Refer to the [github Actions](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/actions), [deployment pipeline](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/wiki/Deployment-Pipeline) and [testing](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-5-taste-the-change/wiki/Testing) sections._
 
 ## 2.1 A feature release has been realised
 _Please refer to 1.1_
@@ -50,3 +50,4 @@ Each sprint, we had 3 user tests which you can find more about in the sprint rep
 ![image](https://github.com/user-attachments/assets/f948e448-0df0-4245-bd1c-154460413d49)
 
 ## 3.1 A (release schedule) planning is made for the long run, co-ordinated with the end user and developers
+The current schedule is to have all features merged into development, at most, by friday morning (last day of each sprint), merge development into main, and friday afternoon create a release off of main with all the completed user stories as description.
