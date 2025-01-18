@@ -42,7 +42,7 @@ npm run test
 ### Pipeline Testing
 Unit tests are automatically executed inside the development pipeline. The following pipeline step ensures all tests pass:
 
-yaml file - step 4 (see picture below)
+**yaml file - step 4** (see picture below)
 ```bash
 - name: Run Tests
   run: npm run test
