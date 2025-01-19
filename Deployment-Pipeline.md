@@ -33,7 +33,7 @@ The development pipeline is designed to ensure seamless integration, testing, an
 
 ## 1.1 Suitable Development Pipeline
 
-The development pipeline is initiated by a push event to either the `main` or `linting` branches, ensuring that changes are validated before merging into production. The pipeline is implemented in a YAML file with the following jobs:
+The development pipeline is initiated by a push event to either the `main` branche, ensuring that changes are validated before merging into production. The pipeline is implemented in a YAML file with the following jobs:
 
 ### Pipeline Jobs:
 
