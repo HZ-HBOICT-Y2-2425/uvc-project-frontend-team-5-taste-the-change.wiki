@@ -53,6 +53,9 @@ Unit tests are automatically executed inside the development pipeline. The follo
 ```
 ![image](https://github.com/user-attachments/assets/1e023e03-1a75-4432-aef0-211c70477868)
 
+**This is an example for a succesful unit test:**
+![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
+
 ## Linter (ESLint)
 The pipeline includes a linter step using ESLint, configured to follow the team's coding standards. The linter checks code quality and enforces consistency for JavaScript, TypeScript, and Svelte files.
 
@@ -93,60 +96,34 @@ The pipeline integrates the linter as a step to automatically check for any lint
 * **Behavior:** Fails on any errors but allows warnings (--max-warnings=-1 ensures no warnings are tolerated).
 * **Execution:** Continues the pipeline even if linting errors are detected (continue-on-error: true).
 
-## Advanced Static Analysis
-Advanced static code analysis tools like SonarQube or CodeClimate are used to generate reports on:
-
-Code smells
-Cyclomatic complexity
-Code coverage
-Example integration for SonarQube:
-
-```yaml
-- name: Run SonarQube Analysis
-  uses: sonarsource/sonarqube-scan-action@v1
-  with:
-    host-url: ${{ secrets.SONAR_HOST_URL }}
-    token: ${{ secrets.SONAR_TOKEN }}
-```
-Increasing Code Coverage
-The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarQube.
-
-Generating Code Coverage Reports
-Run Jest with coverage enabled:
-
-```bash
-jest --coverage
-```
-This generates metrics for:
-
-Statements covered
-Branches covered
-Functions covered
-Reports are reviewed and used to guide development efforts to improve test coverage.
-
-### Increasing Code Coverage
-***
-
-Generating Code Coverage Reports
+# Advanced Static Analysis
+## Increasing Code Coverage
+### Generating Code Coverage Reports
 The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarCloud.
-Run Jest with coverage enabled:
 
+**Run Jest with coverage enabled:**
+
+```
 jest --coverage
+```
 
-This generates metrics for:
-Statements covered
-Branches covered
-Functions covered
+**This generates metrics for:**
+* Statements covered
+* Branches covered
+* Functions covered
+* Coverage reports are also automatically generated in the CI pipeline.
 
-Coverage reports are also automatically generated in the CI pipeline.
-Example CI Workflow Step:
+**Example CI Workflow Step:**
 
+```
 - name: Run Vitest Tests and Generate Coverage
   run: npx vitest --coverage
+```
 
-Commenting Coverage Reports
+**Commenting Coverage Reports**
 Using the jest-coverage-comment action, the pipeline posts coverage results directly on pull requests:
 
+```
 - name: Post Jest Coverage Comment
   uses: MishaKav/jest-coverage-comment@main
   with:
@@ -162,13 +139,12 @@ Using the jest-coverage-comment action, the pipeline posts coverage results dire
     junitxml-path: ./coverage/junit.xml
     coverage-title: Details
     coverage-path: ./coverage/lcov-report/index.html
+```
 
-Summary
-The testing strategy ensures that:
-Unit tests are executed both locally and within the CI/CD pipeline.
-Static code analysis tools enforce coding standards and identify improvement areas.
-Code coverage increases with every sprint, guided by metrics generated from Jest and SonarCloud.
-By implementing these practices, the team ensures the quality, maintainability, and reliability of the application.
-
-![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
+### Summary
+**The testing strategy ensures that:**
+* Unit tests are executed both locally and within the CI/CD pipeline.
+* Static code analysis tools enforce coding standards and identify improvement areas.
+* Code coverage increases with every sprint, guided by metrics generated from Jest and SonarCloud.
+* By implementing these practices, the team ensures the quality, maintainability, and reliability of the application.
 
