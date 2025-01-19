@@ -111,7 +111,7 @@ jest --coverage
 * Statements covered
 * Branches covered
 * Functions covered
-* Coverage reports are also automatically generated in the CI pipeline.
+* Code coverage increases with every sprint, guided by metrics generated from Jest and SonarCloud.
 
 **Example CI Workflow Step:**
 
