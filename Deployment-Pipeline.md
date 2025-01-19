@@ -72,7 +72,7 @@ This is a picture of a merge into main to show that all tests have passed succes
 ## 2.3 UML Sequence Diagram
 
 Below is a UML sequence diagram illustrating the operation of the pipeline:
-![image](https://github.com/user-attachments/assets/5e6dc64d-7266-401d-8b6b-97ebfec6434a)
+![image](https://github.com/user-attachments/assets/08fe3785-fc87-4007-a937-33bceb2911d6)
 
 ## **2.4 Containerization Applied**
 
