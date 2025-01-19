@@ -53,17 +53,46 @@ Unit tests are automatically executed inside the development pipeline. The follo
 ```
 ![image](https://github.com/user-attachments/assets/1e023e03-1a75-4432-aef0-211c70477868)
 
-Static Code Analysis
-Linter (ESLint)
-The pipeline includes a linter step using ESLint, configured to follow the team's coding standards. The linter checks code quality and enforces consistency.
+## Linter (ESLint)
+The pipeline includes a linter step using ESLint, configured to follow the team's coding standards. The linter checks code quality and enforces consistency for JavaScript, TypeScript, and Svelte files.
 
-Pipeline step:
+### ESLint Configuration
+The ESLint configuration is defined in a flat structure, with support for TypeScript and Svelte files. Below are the key highlights of the configuration:
 
-yaml
+- **Ignored Files and Folders**:
+  - `.svelte-kit/**` - Ignore all generated files in the `.svelte-kit` folder.
+  - `.vercel/**` - Ignore all files in the `.vercel` folder.
+
+- **Language Options**:
+  - Uses `@typescript-eslint/parser` for TypeScript parsing.
+  - Includes both browser and Node.js globals.
+
+- **Plugins**:
+  - `@typescript-eslint` for enhanced TypeScript linting.
+  - `eslint-plugin-svelte` for Svelte file support.
+
+- **Rules**:
+  - Recommended rules from `@typescript-eslint` are applied.
+  - Custom rules include:
+    - **CamelCase Enforcement**: Enforces camelCase naming convention for variables, functions, and properties.
+      - Rule: `"camelcase": ["error", { "properties": "always" }]`
+    - **Indentation**: Enforces 2-space indentation across all files, including Svelte.
+      - Rule: `"indent": ["warn", 2]`
+    - Disables the `@typescript-eslint/ban-ts-comment` rule.
+
+### Pipeline Step
+The pipeline integrates the linter as a step to automatically check for any linting errors or warnings during the CI/CD process. 
+
+```yaml
 - name: Run Linter (ESLint)
   run: npx eslint . --max-warnings=-1
   continue-on-error: true
-Advanced Static Analysis
+
+**Command:** Runs ESLint on all files in the repository.
+**Behavior:** Fails on any errors but allows warnings (--max-warnings=-1 ensures no warnings are tolerated).
+**Execution:** Continues the pipeline even if linting errors are detected (continue-on-error: true).
+
+## Advanced Static Analysis
 Advanced static code analysis tools like SonarQube or CodeClimate are used to generate reports on:
 
 Code smells
