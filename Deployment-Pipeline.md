@@ -17,8 +17,7 @@ This document outlines the development pipeline used for deploying the SvelteKit
 8. [Environmental Parameters Management](#31-environmental-parameters-management)
    - [Example](#example)
 9. [Summary of Achievements](#summary-of-achievements)
-10. [Next Steps](#next-steps)
-11. [Proof of Team Efforts](#proof-of-team-efforts)
+10. [Proof of Team Efforts](#proof-of-team-efforts)
 
 ## 1. Chosen Development Pipeline
 
@@ -176,14 +175,6 @@ The team has successfully implemented and tested the pipeline, fulfilling the fo
 - **3.1**: Secure environmental parameter management.
 
 This demonstrates the application of skills required up to level 2.4 and 3.1. The pipeline is reliable, scalable, and adheres to best practices for modern application development.
-
-## Next Steps
-
-To aim for an excellent grade, the team may consider:
-
-- Implementing additional pipeline stages for performance monitoring.
-- Expanding test coverage to include edge cases.
-- Introducing integration tests for multi-service applications.
 
 ## Proof of Team Efforts
 
