@@ -12,7 +12,10 @@ This page outlines the testing strategy for the SvelteKit application, focusing 
    - [Generating Code Coverage Reports](#generating-code-coverage-reports)  
 4. [Summary](#summary)  
 
-## Unit Tests Execution - Local Testing
+## Unit Tests Execution
+
+### Local Testing
+***
 
 Unit tests are executed locally inside the IDE using Jest. Below is an example:
 
@@ -31,35 +34,37 @@ describe('Landing Page', () => {
 });
 ```
 
-**Run the tests locally with:**
+Run the tests locally with:
 
 ```bash
 npm run test
 ```
 
-## Pipeline Testing
+### Pipeline Testing
+***
+
 Unit tests are automatically executed inside the development pipeline. The following pipeline step ensures all tests pass:
 
-**yaml file - step 5** (see picture below)
+**yaml file - step 4** (see picture below)
 ```bash
 - name: Run Tests
   run: npm run test
   continue-on-error: false
 ```
-![image](https://github.com/user-attachments/assets/2c73a6f8-f573-4017-82f1-f126a1ee1605)
+![image](https://github.com/user-attachments/assets/1e023e03-1a75-4432-aef0-211c70477868)
 
-## Linter (ESLint)
+Static Code Analysis
+Linter (ESLint)
 The pipeline includes a linter step using ESLint, configured to follow the team's coding standards. The linter checks code quality and enforces consistency.
 
-**yaml file - step 4** (see picture below)
-```bash
+Pipeline step:
+
+yaml
+Code kopiëren
 - name: Run Linter (ESLint)
   run: npx eslint . --max-warnings=-1
   continue-on-error: true
-```
-![image](https://github.com/user-attachments/assets/1e023e03-1a75-4432-aef0-211c70477868)
-
-## Advanced Static Analysis
+Advanced Static Analysis
 Advanced static code analysis tools like SonarQube or CodeClimate are used to generate reports on:
 
 Code smells
@@ -90,12 +95,50 @@ Branches covered
 Functions covered
 Reports are reviewed and used to guide development efforts to improve test coverage.
 
+### Increasing Code Coverage
+***
+
+Generating Code Coverage Reports
+The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarCloud.
+Run Jest with coverage enabled:
+
+jest --coverage
+
+This generates metrics for:
+Statements covered
+Branches covered
+Functions covered
+
+Coverage reports are also automatically generated in the CI pipeline.
+Example CI Workflow Step:
+
+- name: Run Vitest Tests and Generate Coverage
+  run: npx vitest --coverage
+
+Commenting Coverage Reports
+Using the jest-coverage-comment action, the pipeline posts coverage results directly on pull requests:
+
+- name: Post Jest Coverage Comment
+  uses: MishaKav/jest-coverage-comment@main
+  with:
+    github-token: ${{ secrets.TEST_TOKEN }}
+    coverage-summary-path: ./coverage/coverage-summary.json
+    title: Frontend Coverage Report
+    summary-title: Summary
+    badge-title: Coverage
+    hide-comment: false
+    create-new-comment: true
+    hide-summary: false
+    junitxml-title: Tests ran
+    junitxml-path: ./coverage/junit.xml
+    coverage-title: Details
+    coverage-path: ./coverage/lcov-report/index.html
+
 Summary
 The testing strategy ensures that:
-
 Unit tests are executed both locally and within the CI/CD pipeline.
 Static code analysis tools enforce coding standards and identify improvement areas.
-Code coverage increases with every sprint.
+Code coverage increases with every sprint, guided by metrics generated from Jest and SonarCloud.
 By implementing these practices, the team ensures the quality, maintainability, and reliability of the application.
 
 ![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
