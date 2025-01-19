@@ -87,10 +87,11 @@ The pipeline integrates the linter as a step to automatically check for any lint
 - name: Run Linter (ESLint)
   run: npx eslint . --max-warnings=-1
   continue-on-error: true
+```
 
-**Command:** Runs ESLint on all files in the repository.
-**Behavior:** Fails on any errors but allows warnings (--max-warnings=-1 ensures no warnings are tolerated).
-**Execution:** Continues the pipeline even if linting errors are detected (continue-on-error: true).
+* **Command:** Runs ESLint on all files in the repository.
+* **Behavior:** Fails on any errors but allows warnings (--max-warnings=-1 ensures no warnings are tolerated).
+* **Execution:** Continues the pipeline even if linting errors are detected (continue-on-error: true).
 
 ## Advanced Static Analysis
 Advanced static code analysis tools like SonarQube or CodeClimate are used to generate reports on:
@@ -100,22 +101,22 @@ Cyclomatic complexity
 Code coverage
 Example integration for SonarQube:
 
-yaml
-Code kopiëren
+```yaml
 - name: Run SonarQube Analysis
   uses: sonarsource/sonarqube-scan-action@v1
   with:
     host-url: ${{ secrets.SONAR_HOST_URL }}
     token: ${{ secrets.SONAR_TOKEN }}
+```
 Increasing Code Coverage
 The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarQube.
 
 Generating Code Coverage Reports
 Run Jest with coverage enabled:
 
-bash
-Code kopiëren
+```bash
 jest --coverage
+```
 This generates metrics for:
 
 Statements covered
