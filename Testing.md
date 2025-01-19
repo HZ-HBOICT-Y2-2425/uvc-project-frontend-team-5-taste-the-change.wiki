@@ -7,7 +7,6 @@ This page outlines the testing strategy for the SvelteKit application, focusing 
    - [Pipeline Testing](#pipeline-testing)  
 2. [Static Code Analysis](#static-code-analysis)  
    - [Linter (ESLint)](#linter-eslint)  
-   - [Advanced Static Analysis](#advanced-static-analysis)  
 3. [Increasing Code Coverage](#increasing-code-coverage)  
    - [Generating Code Coverage Reports](#generating-code-coverage-reports)  
 4. [Summary](#summary)  
@@ -96,7 +95,6 @@ The pipeline integrates the linter as a step to automatically check for any lint
 * **Behavior:** Fails on any errors but allows warnings (--max-warnings=-1 ensures no warnings are tolerated).
 * **Execution:** Continues the pipeline even if linting errors are detected (continue-on-error: true).
 
-# Advanced Static Analysis
 ## Increasing Code Coverage
 ### Generating Code Coverage Reports
 The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarCloud.
