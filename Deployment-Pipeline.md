@@ -70,9 +70,67 @@ _Refer to the picture below and 1.2's first screenshot as an example of a succes
 This is a picture of a merge into main to show that all tests have passed succesfully, and the code is deployed in vercel automaticly. 
 
 ## 2.3 UML Sequence Diagram
+Below are 2 UML sequence diagrams illustrating the operation of the pipeline (succes and failed):
 
-Below is a UML sequence diagram illustrating the operation of the pipeline:
+### Succcesful Deployment
+![image](https://github.com/user-attachments/assets/d29580db-fb90-4747-9408-172d0caf790b)
+
+This diagram represents the sequence of events in the process of deploying a SvelteKit app to Vercel using GitHub Actions. 
+Here’s a breakdown of each step:
+
+**Push Event to 'main' Branch:**
+The process starts when a push event is triggered to the main branch in the GitHub repository.
+
+**Checkout Code:**
+The code is checked out from the repository using GitHub Actions' checkout step, ensuring that the most recent version of the code is available for deployment.
+
+**Setup Node.js:**
+Node.js is set up with version 20 on the GitHub Actions runner. 
+This step ensures that the environment matches the app's requirements for running.
+
+**Run npm install:**
+Dependencies are installed using `npm install`. This installs all necessary packages defined in the package.json file.
+Once successful, a confirmation of dependencies being installed is shown.
+
+**Run npm run build:**
+The build process is executed using `npm run build`. This step compiles the SvelteKit application and prepares it for deployment.
+Upon success, a confirmation of the build being successful is shown.
+
+**Deploy to Vercel:**
+The final step deploys the application to Vercel using the Vercel CLI (`npx vercel --prod`).
+A successful deployment message confirms that the app is now live on Vercel.
+
+**Summary of the UML Sequence:**
+* **GitHub Actions Runner** initiates the process, checking out the repository and setting up the necessary environment (Node.js, dependencies).
+* **Node.js** performs setup and handles the build and installation tasks.
+* **Vercel** is responsible for deploying the app after it has been successfully built.
+
+### Failed Deployment 
 ![image](https://github.com/user-attachments/assets/08fe3785-fc87-4007-a937-33bceb2911d6)
+This UML sequence diagram represents a **failed** deployment process for a SvelteKit app to Vercel using GitHub Actions. Here’s an explanation of the events:
+
+### Process Breakdown:
+**Push Event to 'main' Branch:**
+The process starts when a push event is triggered to the main branch in the repository.
+
+**Checkout Code:**
+The code is checked out from the repository to the GitHub Actions runner, ensuring the latest code is ready for the pipeline.
+
+**Setup Node.js:**
+Node.js version 18 is set up in the environment to match the application’s requirements. This is a preparatory step for running Node.js-based scripts.
+
+**Run npm install:**
+Dependencies are installed using `npm install`. This step fetches the required libraries and packages listed in the package.json file.
+
+**Simulate Error:**
+During the dependency installation process, an error occurs (exit code 1). This could be due to a missing package, a conflict, or a misconfiguration.
+
+**Abort Workflow Due to Error:**
+The error prevents the workflow from proceeding further. As a result, the pipeline is aborted.
+No further steps (such as building the project or deploying to Vercel) are triggered.
+
+**No Build or Deploy Triggered:**
+Since the workflow terminates prematurely, the application is neither built nor deployed.
 
 ## **2.4 Containerization Applied**
 
