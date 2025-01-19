@@ -139,7 +139,7 @@ Using the jest-coverage-comment action, the pipeline posts coverage results dire
     coverage-path: ./coverage/lcov-report/index.html
 ```
 
-### Summary
+## Summary
 **The testing strategy ensures that:**
 * Unit tests are executed both locally and within the CI/CD pipeline.
 * Static code analysis tools enforce coding standards and identify improvement areas.
