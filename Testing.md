@@ -39,6 +39,9 @@ Run the tests locally with:
 npm run test
 ```
 
+**This is an example for a succesful unit test:**
+![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
+
 ### Pipeline Testing
 ***
 
@@ -51,9 +54,6 @@ Unit tests are automatically executed inside the development pipeline. The follo
   continue-on-error: false
 ```
 ![image](https://github.com/user-attachments/assets/1e023e03-1a75-4432-aef0-211c70477868)
-
-**This is an example for a succesful unit test:**
-![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
 
 ## Linter (ESLint)
 The pipeline includes a linter step using ESLint, configured to follow the team's coding standards. The linter checks code quality and enforces consistency for JavaScript, TypeScript, and Svelte files.
