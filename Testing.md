@@ -40,7 +40,7 @@ npm run test
 ```
 
 **This is an example for a succesful unit test:**
-![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
+![image](https://github.com/user-attachments/assets/8ee0d301-cdee-4946-b0c2-8bbd8b296330)
 
 ### 2.1 Unit tests are automatically executed inside the development pipeline
 ***
