@@ -35,7 +35,7 @@ With the use of [pull requests and reviews](https://github.com/HZ-HBOICT-Y2-2425
 ![image](https://github.com/user-attachments/assets/9105610f-ef7c-4fe8-92b2-3bbad297e76e)
 
 ## 2.5 A release has been rolled back to an earlier stable version
-Release 2.0 has had to be deleted when it was first created due to missing the updated footer. We temporarily rolled back to version 1.0 while updating the last bits of code before remaking the 2.0 release.
+![image](https://github.com/user-attachments/assets/c5a65961-b8d9-4f86-ac16-6a62d953b61a)
 
 ## 2.6 A hotfix release has been realised
 We have hotfixed the recipe page's alignment with the following pull request:
