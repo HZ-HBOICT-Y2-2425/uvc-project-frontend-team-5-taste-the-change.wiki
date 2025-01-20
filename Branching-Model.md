@@ -13,9 +13,9 @@ We have chosen to use the GitFlow model with a small modification. Instead of ha
 ![Schermafbeelding 2025-01-18 153325](https://github.com/user-attachments/assets/68087282-ca8c-4565-a073-e8ec046e5e1e)
 
 GitFlow facilitates multi-feature development by:
-- **Isolation of features**: By having seperate feature branches, each feature is developed in a place isolated from other features. This reduces the changes of conflicts, which in turn will better streamline and fasten our development process. 
-- **Parallel Development**: Due to having separate feature branches, as a team we can work on multiple features at the exact same time, without being dependant on eachother. 
-- **Integration and testing**: Feature branches will be merged into the development branch, which therefor serves as an integration branch. It enables Continous Integration and testing of all features before merging it to main, ensuring no bugs are left behind. 
+- **Isolation of features**: By having separate feature branches, each feature is developed in a place isolated from other features. This reduces the changes of conflicts, which in turn will better streamline and fasten our development process. 
+- **Parallel Development**: Due to having separate feature branches, as a team we can work on multiple features at the exact same time, without being dependent on eachother. 
+- **Integration and testing**: Feature branches will be merged into the development branch, which therefor serves as an integration branch. It enables Continuous Integration and testing of all features before merging it to main, ensuring no bugs are left behind. 
 
 GitFlow's structured approach to branching helps manage complex projects, ensures code stability and allows for organized, efficient development of multiple features.
 
@@ -39,7 +39,7 @@ GitFlow facilitates hotfices on released software by:
 - **Direct deployment**: Once the hotfix is tested and confirmed, it can be merged back into the main branch and deployed immediately. This ensures that the fix reaches users as quickly as possible.
 - **Synchronization**: After the hotfix is merged into main, it is also merged back into the develop branch to keep the development branch up-to-date, preventing the bug from reoccurring in future releases. 
 
-By supporting hotfixes in this way, the GitFlow model allows for a structured yet flexible approach to managing urgent bugfixes, ensuring that critical issues can be resolved in a proper way and quickly reach the end user. 
+By supporting hotfixes in this way, the GitFlow model allows for a structured yet flexible approach to managing urgent bug fixes, ensuring that critical issues can be resolved in a proper way and quickly reach the end user. 
 
 ## 3.1 Other branching models/workflows are useful as well but did not fit the teams way of working (elaborate the differences)
 We made the decision to stick with a slightly adjusted version of GitFlow, as we felt that this branching model fit our way of working best, while also supporting our needs regarding managing multiple releases, developing multiple features simultaneously & creating hotfixes on released software. 
@@ -60,19 +60,19 @@ We made the decision to stick with a slightly adjusted version of GitFlow, as we
 ### GitHub Flow
 This is a simplified version of GitFlow, where both the release and development branches have been removed. You make feature branches off of main and when you finish developing and testing you merge that back into main. The feature branch is then deleted. Some pros and cons about this model:
 - **pro**: Suited for small teams and web applications. 
-- **pro**: Allows for fast feedabck loops so teams can quickly identify issues and resolve them.
+- **pro**: Allows for fast feedback loops so teams can quickly identify issues and resolve them.
 - **con**: Not suitable for handling multiple releases.
-- **con**: The lack of development branches makes this strategy vunerable to bugs, which could lead to unstable production code.
+- **con**: The lack of development branches makes this strategy vulnerable to bugs, which could lead to unstable production code.
 
 ### GitLab Flow
-GitLab Flow is a simpler alternative to GitFlow that combines feature-driven development and feature branching with issue tracking. GitLab Flow works directly from the main branch, so there is no development branch involved. This is great when you prefer to have your staging environment & production environment seperately. Since this model didn't fit us at all, here's a few reasons why:
-1. Seperate staging & production environments
-2. Not suitable for continous integration (due to separate environments)
+GitLab Flow is a simpler alternative to GitFlow that combines feature-driven development and feature branching with issue tracking. GitLab Flow works directly from the main branch, so there is no development branch involved. This is great when you prefer to have your staging environment & production environment separately. Since this model didn't fit us at all, here's a few reasons why:
+1. Separate staging & production environments
+2. Not suitable for continuous integration (due to separate environments)
 3. Works best of situations where you don't control the timing of the release, such as when a new version first has to be reviewed and approved by an external party, before it actually releases to the end user.
 
 ### Trunk-based development
-Trunk-based development is a branching strategy that requires no branches. Instead, developers integrate their changes into a shared trunk atleast once a day. This shared trunk should be ready for release anytime. The idea behind this is that you can make smaller changes more fequently and avoid merge conflicts. Some pros and cons of this model are:
-- **pro**: Fits continous integration
+Trunk-based development is a branching strategy that requires no branches. Instead, developers integrate their changes into a shared trunk at least once a day. This shared trunk should be ready for release anytime. The idea behind this is that you can make smaller changes more frequently and avoid merge conflicts. Some pros and cons of this model are:
+- **pro**: Fits continuous integration
 - **pro**: Allows you to have better visibility over what changes are being made
-- **con**: Very vunerable to bugs sneaking in
+- **con**: Very vulnerable to bugs sneaking in
 - **con**: Is more suited for senior developers, who already have quite a lot of experience with different models for development and like to experiment.
