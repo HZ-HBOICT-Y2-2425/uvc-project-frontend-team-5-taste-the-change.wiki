@@ -27,7 +27,7 @@ describe('Landing Page', () => {
     // Render the landing page component
     const { getByText } = render(LandingPage);
 
-    // Test if certain content exists (adjust to what should be on your homepage)
+    // Test if certain content exists
     expect(getByText('Embrace a greener plate. One Bite at a Time.')).toBeInTheDocument();
   });
 });
@@ -97,7 +97,7 @@ The pipeline integrates the linter as a step to automatically check for any lint
 
 ## Increasing Code Coverage
 ### Generating Code Coverage Reports
-The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest or SonarCloud.
+The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest.
 
 **Run Jest with coverage enabled:**
 
@@ -109,7 +109,7 @@ jest --coverage
 * Statements covered
 * Branches covered
 * Functions covered
-* Code coverage increases with every sprint, guided by metrics generated from Jest and SonarCloud.
+* Code coverage increases with every sprint, guided by metrics generated from Jest.
 
 **Example CI Workflow Step:**
 
