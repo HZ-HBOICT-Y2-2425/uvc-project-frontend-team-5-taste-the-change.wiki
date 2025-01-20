@@ -13,7 +13,7 @@ This page outlines the testing strategy for the SvelteKit application, focusing 
 
 ## Unit Tests Execution
 
-### Local Testing
+### 1.1 Unit tests are executed locally insde the IDE
 ***
 
 Unit tests are executed locally inside the IDE using Jest. Below is an example:
@@ -42,7 +42,7 @@ npm run test
 **This is an example for a succesful unit test:**
 ![image](https://github.com/user-attachments/assets/d8d46a57-7d7c-4e0e-8ae8-32db537251fb)
 
-### Pipeline Testing
+### 2.1 Unit tests are automatically executed inside the development pipeline
 ***
 
 Unit tests are automatically executed inside the development pipeline. The following pipeline step ensures all tests pass:
@@ -55,7 +55,8 @@ Unit tests are automatically executed inside the development pipeline. The follo
 ```
 ![image](https://github.com/user-attachments/assets/1e023e03-1a75-4432-aef0-211c70477868)
 
-## Linter (ESLint)
+## 2.2 A linter (ESLint) is added to the development pipeline **and** adjusted in accordance to the teams coding standards
+
 The pipeline includes a linter step using ESLint, configured to follow the team's coding standards. The linter checks code quality and enforces consistency for JavaScript, TypeScript, and Svelte files.
 
 ### ESLint Configuration
@@ -95,7 +96,8 @@ The pipeline integrates the linter as a step to automatically check for any lint
 * **Behavior:** Fails on any errors but allows warnings (--max-warnings=-1 ensures no warnings are tolerated).
 * **Execution:** Continues the pipeline even if linting errors are detected (continue-on-error: true).
 
-## Increasing Code Coverage
+## 2.3 An advaced static code analysis tool is run by the CI pipeline reporting code metrics such as code smells and cyclomatic complexity, code coverage. 
+
 ### Generating Code Coverage Reports
 The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest.
 
