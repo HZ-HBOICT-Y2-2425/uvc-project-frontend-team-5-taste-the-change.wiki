@@ -175,11 +175,3 @@ The team has successfully implemented and tested the pipeline, fulfilling the fo
 - **3.1**: Secure environmental parameter management.
 
 This demonstrates the application of skills required up to level 2.4 and 3.1. The pipeline is reliable, scalable, and adheres to best practices for modern application development.
-
-## Proof of Team Efforts
-
-- Commit history showing collaboration.
-- Screenshots of successful pipeline runs.
-- UML sequence diagram image.
-- Docker image logs demonstrating successful builds.
-- GitHub Actions configuration (provided above).
