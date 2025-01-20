@@ -51,7 +51,7 @@ We made the decision to stick with a slightly adjusted version of GitFlow, as we
 
 ### Cons of GitFlow
 - In the event that testing of changes fails, it will become difficult to find out where the issue exactly is, due to the big amount of commits. 
-- Can be compicated and advanced for many of today's projects. 
+- Can be complicated and advanced for many of today's projects. 
  
 ### Some of the other options that we looked at are:
 
