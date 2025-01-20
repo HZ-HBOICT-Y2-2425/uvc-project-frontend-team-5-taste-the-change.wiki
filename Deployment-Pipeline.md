@@ -72,7 +72,7 @@ This is a picture of a merge into main to show that all tests have passed succes
 Below are 2 UML sequence diagrams illustrating the operation of the pipeline (succes and failed):
 
 ### Succcesful Deployment
-![image](https://github.com/user-attachments/assets/d29580db-fb90-4747-9408-172d0caf790b)
+![successful deployment](https://github.com/user-attachments/assets/ad37db7f-e1b9-4c7d-a48a-b7472c03b46a)
 
 This diagram represents the sequence of events in the process of deploying a SvelteKit app to Vercel using GitHub Actions. 
 Here’s a breakdown of each step:
@@ -104,8 +104,8 @@ A successful deployment message confirms that the app is now live on Vercel.
 * **Node.js** performs setup and handles the build and installation tasks.
 * **Vercel** is responsible for deploying the app after it has been successfully built.
 
-### Failed Deployment 
-![image](https://github.com/user-attachments/assets/08fe3785-fc87-4007-a937-33bceb2911d6)
+### Failed Deployment
+![unsuccessful deployment](https://github.com/user-attachments/assets/8c06c5d7-c7b1-48a3-8c7e-964a72a99689)
 
 This UML sequence diagram represents a **failed** deployment process for a SvelteKit app to Vercel using GitHub Actions. Here’s an explanation of the events:
 
