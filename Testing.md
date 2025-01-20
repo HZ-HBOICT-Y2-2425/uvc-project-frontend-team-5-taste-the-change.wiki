@@ -119,6 +119,7 @@ jest --coverage
 ```
 
 **Commenting Coverage Reports**
+![image](https://github.com/user-attachments/assets/5e713d93-998d-4679-a398-f9e74e8126e1)
 Using the jest-coverage-comment action, the pipeline posts coverage results directly on pull requests:
 
 ```
