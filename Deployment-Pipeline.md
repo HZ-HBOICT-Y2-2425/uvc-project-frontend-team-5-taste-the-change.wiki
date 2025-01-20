@@ -106,6 +106,7 @@ A successful deployment message confirms that the app is now live on Vercel.
 
 ### Failed Deployment 
 ![image](https://github.com/user-attachments/assets/08fe3785-fc87-4007-a937-33bceb2911d6)
+
 This UML sequence diagram represents a **failed** deployment process for a SvelteKit app to Vercel using GitHub Actions. Here’s an explanation of the events:
 
 ### Process Breakdown:
