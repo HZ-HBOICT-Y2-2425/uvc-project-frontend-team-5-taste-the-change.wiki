@@ -138,10 +138,15 @@ Containerization ensures that the backend services are packaged, tested, and dep
 
 ### **Implementation**
 - **Packaging**: Each backend service is defined as a Docker container in the `docker-compose.yml` file. The pipeline builds Docker images for services like `Articles API`, `Recipes API`, and `Goals API`, ensuring they include dependencies such as Node.js and npm packages.
-  
-- **Testing**: Although not yet fully implemented, the pipeline structure supports adding automated tests (e.g., unit or integration tests) before building Docker images. This ensures the functionality of services before deployment.
 
-- **Deployment**: The pipeline uses the `docker-compose up -d` command to deploy the containers to the target environment. The images are also pushed to Docker Hub, enabling reuse across environments.
+- **Deployment**: The pipeline uses the `docker-compose up -d` command to deploy the containers to render. The images are also pushed to Docker Hub, enabling reuse across environments.
+![image](https://github.com/user-attachments/assets/599004cc-4fe0-42ce-bcb6-4303740e3ffc)
+![image](https://github.com/user-attachments/assets/b9644372-1c96-4151-8050-bbd887d29f7f)
+Here you can see the backend deployed in render.
+
+![image](https://github.com/user-attachments/assets/587b43ac-4d02-4641-bdee-f5909b5926cf)
+
+This is an URL example and the content it uses in the frontend.
 
 #### **Evidence**
 1. **Docker Compose Usage**:
