@@ -39,7 +39,7 @@ Run the tests locally with:
 npm run test
 ```
 
-**This is an example for a succesful unit test:**
+**This is an example of all succesful unit tests:**
 ![image](https://github.com/user-attachments/assets/4db670c6-fd45-437e-86cf-658f18d30c55)
 
 ### 2.1 Unit tests are automatically executed inside the development pipeline
