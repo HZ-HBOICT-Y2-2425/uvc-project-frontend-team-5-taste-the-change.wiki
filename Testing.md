@@ -40,8 +40,7 @@ npm run test
 ```
 
 **This is an example of all succesful unit tests:**
-![image](https://github.com/user-attachments/assets/4db670c6-fd45-437e-86cf-658f18d30c55)
-
+![image](https://github.com/user-attachments/assets/4e3306e0-5e0a-4238-b072-226c8143770e)
 ### 2.1 Unit tests are automatically executed inside the development pipeline
 ***
 
@@ -121,7 +120,7 @@ jest --coverage
 ```
 
 **Commenting Coverage Reports**
-![image](https://github.com/user-attachments/assets/5e713d93-998d-4679-a398-f9e74e8126e1)
+![image](https://github.com/user-attachments/assets/075ae6d6-b915-49b3-bd36-303dc92914d4)
 Using the jest-coverage-comment action, the pipeline posts coverage results directly on pull requests:
 
 ```
