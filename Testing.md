@@ -100,17 +100,17 @@ The pipeline integrates the linter as a step to automatically check for any lint
 ### Generating Code Coverage Reports
 The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest.
 
-**Run Jest with coverage enabled:**
+**Run Vitest with coverage enabled:**
 
 ```
-jest --coverage
+vitest --coverage
 ```
 
 **This generates metrics for:**
 * Statements covered
 * Branches covered
 * Functions covered
-* Code coverage increases with every sprint, guided by metrics generated from Jest.
+* Code coverage increases with every sprint, guided by metrics generated from Vitest.
 
 **Example CI Workflow Step:**
 
@@ -121,30 +121,13 @@ jest --coverage
 
 **Commenting Coverage Reports**
 ![image](https://github.com/user-attachments/assets/075ae6d6-b915-49b3-bd36-303dc92914d4)
-Using the jest-coverage-comment action, the pipeline posts coverage results directly on pull requests:
+Using the vitest-coverage-comment action, the pipeline posts coverage results directly on pull requests:
 
-```
-- name: Post Jest Coverage Comment
-  uses: MishaKav/jest-coverage-comment@main
-  with:
-    github-token: ${{ secrets.TEST_TOKEN }}
-    coverage-summary-path: ./coverage/coverage-summary.json
-    title: Frontend Coverage Report
-    summary-title: Summary
-    badge-title: Coverage
-    hide-comment: false
-    create-new-comment: true
-    hide-summary: false
-    junitxml-title: Tests ran
-    junitxml-path: ./coverage/junit.xml
-    coverage-title: Details
-    coverage-path: ./coverage/lcov-report/index.html
-```
+![image](https://github.com/user-attachments/assets/441186b3-55f0-453f-8f99-2004eb2851f8)
 
 ## Summary
 **The testing strategy ensures that:**
 * Unit tests are executed both locally and within the CI/CD pipeline.
 * Static code analysis tools enforce coding standards and identify improvement areas.
-* Code coverage increases with every sprint, guided by metrics generated from Jest and SonarCloud.
 * By implementing these practices, the team ensures the quality, maintainability, and reliability of the application.
 
