@@ -16,7 +16,7 @@ This page outlines the testing strategy for the SvelteKit application, focusing 
 ### 1.1 Unit tests are executed locally insde the IDE
 ***
 
-Unit tests are executed locally inside the IDE using Jest. Below is an example:
+Unit tests are executed locally inside the IDE using Vitest. Below is an example:
 
 ```javascript
 import { render } from '@testing-library/svelte';
@@ -98,7 +98,7 @@ The pipeline integrates the linter as a step to automatically check for any lint
 ## 2.3 An advaced static code analysis tool is run by the CI pipeline reporting code metrics such as code smells and cyclomatic complexity, code coverage. 
 
 ### Generating Code Coverage Reports
-The team commits to increasing code coverage each sprint, proven with output from metrics tools like Jest.
+The team commits to increasing code coverage each sprint, proven with output from metrics tools like Vitest.
 
 **Run Vitest with coverage enabled:**
 
